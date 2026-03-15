@@ -1,4 +1,6 @@
 Project
+######
+Final output stored in the path: dataset/output/nyc_jobs_processed
 
 NYC Jobs Data Engineering Coding Challenge
 
@@ -7,7 +9,7 @@ The dataset used in this challenge contains job postings from the New York City 
 The analysis and processing were implemented using Apache Spark (PySpark) in Jupyter Notebook.
 
 Learnings
-
+#########
 During this challenge, I gained better understanding of working with structured and semi-structured data using PySpark.
 
 I explored the dataset to understand different column types such as numeric columns (salary ranges, number of positions), categorical columns (agency, job category), and text columns (job description, preferred skills).
@@ -17,7 +19,7 @@ Since the dataset provides salary in a range format, I created a new feature cal
 I also implemented several analytical functions to answer the required KPIs such as top job categories, salary distribution, highest salary per agency, and highest paid skills.
 
 Challenges Faced
-
+################
 One of the main challenges I faced was related to CSV parsing issues.
 
 Some columns in the dataset contain long text fields such as:
@@ -73,7 +75,7 @@ For identifying skills, I extracted skills from the Preferred Skills column by s
 For the KPI related to salary trends in the last two years, I used the Posting Date column as the reference.
 
 Future Improvements
-
+####################
 This solution can be improved further by:
 
 Using NLP techniques to extract skills more accurately from job descriptions.
