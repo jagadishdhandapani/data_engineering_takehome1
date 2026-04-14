@@ -83,10 +83,5 @@ By now you would have already have below things in place:
 - Sample function within the notebook arriving at a basic KPI.
 - Sample test case for testing the function. 
 
-## Submission:
- 
-Once you have completed your work, share an invite of **your own** GitHub repo to **projectsfordatachapter@gmail.com**, and send out an email to our hiring team. 
-We will review your work.
-
 # Happy Coding!!
 
